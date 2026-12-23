@@ -1,0 +1,11 @@
+[project]
+name = "dcr"
+version = "0.1.0"
+description = "Dynamics-Consistent Observation Reliability in RL"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+include = ["dcr*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
